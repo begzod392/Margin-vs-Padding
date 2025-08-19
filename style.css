@@ -1,0 +1,24 @@
+body {
+  background-color: #2f4f4f;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  background: #2b1818;
+  color: white;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.box {
+  background: aqua;
+  border: 10px solid black;
+  margin: 20px auto;
+  padding: 15px;
+  width: 500px;
+  text-align: left;
+  color: black;
+  box-shadow: 0 0 5px red;
+}
